@@ -1,5 +1,5 @@
 
-# Ex.No:6 Design an android application Send SMS using Intent.
+# Ex.No:3 Design an android application Send SMS using Intent.
 
 
 ## AIM:
@@ -30,8 +30,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to create and design an android application Send SMS using Intent.
-Developed by:
-Registeration Number :
+Developed by: Mohamed Fazludeen
+Registeration Number : 212225040240
 */
 ```
 
