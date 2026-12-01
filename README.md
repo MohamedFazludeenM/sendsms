@@ -34,7 +34,7 @@ Developed by: Mohamed Fazludeen
 Registeration Number : 212225040240
 */
 ```
-MAIN ACTIVITY.JAVA
+# MAIN ACTIVITY.JAVA
 ```
 package com.example.sms;
 
@@ -72,7 +72,7 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 ```
-ACTIVITY MAIN.XML:
+# ACTIVITY MAIN.XML:
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -164,7 +164,7 @@ ACTIVITY MAIN.XML:
 </androidx.constraintlayout.widget.ConstraintLayout>
 ```
 
-ANDROID MANIFEST.XML:
+# ANDROID MANIFEST.XML:
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
